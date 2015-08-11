@@ -17,4 +17,3 @@
 ######Status: No Started
 * Add javascript components for timer, charts, song list transitions
 
----
