@@ -11,6 +11,6 @@
 ######Status: In Progress
 * Create HTML & CSS prototype of Chord Change section
 
-#4. Prototype: JavaScript
+##4. Prototype: JavaScript
 ######Status: No Started
 * Add javascript components for timer, charts, song list transitions
