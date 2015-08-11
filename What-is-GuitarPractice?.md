@@ -1,4 +1,4 @@
-Guitar Practice is a web app demo I'm currently building. 
+Guitar Practice is a web app demo I'm currently building. Here are the features and tech I'm planning for the final version:
 
 ###Completed App Features
 #####1 Minute Chord Change Timer
