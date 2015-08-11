@@ -7,11 +7,11 @@ Guitar Practice is a web app demo I'm currently building.
 - Add new sets of chord changes and your skills increase.
 - Chart progress over time.
 
-### Song List
+#### Song List
 - View chord progressions, strum patterns, capo fret number, and BPM for songs you've learned.
 - Add new songs to your list.
  
-Completed App Tech:
+#####Completed App Tech:
 * HTML5 semantic markup, CSS3 styling
 - Responsive layouts
 - Drag and drop elements
