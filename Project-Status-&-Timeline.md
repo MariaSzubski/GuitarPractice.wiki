@@ -1,3 +1,5 @@
+
+***
 ##1. Wireframes
 ######Status: Completed Aug 08
 * Hand sketch design solutions
@@ -14,3 +16,5 @@
 ##4. Prototype: JavaScript
 ######Status: No Started
 * Add javascript components for timer, charts, song list transitions
+
+---
