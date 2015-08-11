@@ -1,6 +1,6 @@
 Guitar Practice is a web app demo I'm currently building. Here are the features and tech I'm planning for the final version:
 
-###Completed App Features
+###Features
 #####1 Minute Chord Change Timer
 - Start and stop a 1 minute timer.
 - Track your maximum number changes between a set of chords in 1 minute.
@@ -15,7 +15,7 @@ Guitar Practice is a web app demo I'm currently building. Here are the features 
     - BPM
 - Add new songs to your list.
  
-###Completed App Tech
+###Technology
 * HTML5 semantic markup, CSS3 styling
     - Responsive layouts
     - Drag and drop elements
