@@ -23,3 +23,9 @@ Guitar Practice is a web app demo I'm currently building. Here are the features 
 * Javascript to show/hide content and for timer.
 * Database for songs and chord change data
 * Data Visualization
+
+###Timeline
+#####Wireframes
+#######Status: Completed Aug 08
+* Hand sketch design solutions
+* Create wireframes in Illustrator
